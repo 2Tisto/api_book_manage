@@ -1,0 +1,42 @@
+@baseURL = http://localhost/api_book_mananne_editionment/public
+
+### Récuperer tous les livres
+GET {{baseURL}}/books
+
+### Récuperer un livre
+GET {{baseURL}}/book/33
+
+### Crée un livre
+POST {{baseURL}}/book
+Content-Type: application/json
+
+{
+    "nom": "Le lièvre et le lion",
+    "author": "Tisto",
+    "anne_edition": "2010",
+    "maison_edition": "642la maille"
+}
+
+### Modifier toutes les infos d'un livre
+PUT {{baseURL}}/book/1
+Content-Type: application/json
+
+{
+    "nom": "Le respect",
+    "author": "John",
+    "anne_edition": "2000",
+    "maison_edition": "les elites"
+}
+
+### Modifier partiellement les infos d'un livre
+PATCH {{baseURL}}/book/1
+Content-Type: application/json
+
+
+{
+    "anne_edition": "20",
+    "maison_edition": "64292STI25"
+}
+
+### Supprimer un livre
+DELETE {{baseURL}}/book/26
